@@ -23,6 +23,8 @@ wheels/
 *.egg-info/
 .installed.cfg
 *.egg
+.specify
+.codebuddy
 
 # PyInstaller
 *.manifest
